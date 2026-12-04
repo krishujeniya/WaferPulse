@@ -3,7 +3,7 @@
 ## Task
 Deployed and configured the **WaferPulse** industrial MLOps platform:
 - Renamed repository to `krishujeniya/WaferPulse` via GitHub CLI.
-- Configured production brand domain on Vercel: `https://waferpulse.vercel.app`.
+- Configured production brand domain on Vercel: `https://waferpulse.krishujeniya.workers.dev`.
 - Configured production GitHub Pages URL: `https://krishujeniya.github.io/WaferPulse/`.
 - Generated SVG brand identity, logo mark, and favicon (`frontend/public/logo.svg`, `frontend/public/favicon.svg`, `assets/waferpulse-logo.svg`, `assets/social-card.svg`).
 - Updated all API metadata, schemas, and tests to assert `WaferPulse MLOps Platform`.
@@ -15,18 +15,18 @@ Deployed and configured the **WaferPulse** industrial MLOps platform:
 
 ## Live Deployments & Verification Evidence
 - Frontend Dashboard: `https://krishujeniya.github.io/WaferPulse/`
-- Backend API Endpoint: `https://waferpulse.vercel.app`
+- Backend API Endpoint: `https://waferpulse.krishujeniya.workers.dev`
 - Verification Commands:
   - `curl -i https://krishujeniya.github.io/WaferPulse/`
-  - `curl -i https://waferpulse.vercel.app/health`
-  - `curl -s https://waferpulse.vercel.app/api/v1/monitoring/fab-overview`
+  - `curl -i https://waferpulse.krishujeniya.workers.dev/health`
+  - `curl -s https://waferpulse.krishujeniya.workers.dev/api/v1/monitoring/fab-overview`
 - Test Ratchet:
   - 15 passed in pytest (`PYTHONPATH=. pytest tests/ -v`).
   - Ruff lint clean (`ruff check --select E,F --ignore E501 src backend`).
 
 ## Next Authorized Command
 ```bash
-curl -i https://waferpulse.vercel.app/health
+curl -i https://waferpulse.krishujeniya.workers.dev/health
 ```
 
 ## 2026-11-09 Dashboard Design and State Clarity
