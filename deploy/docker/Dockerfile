@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.4
 # Default Dockerfile builds the production backend service
-FROM python:3.12-slim AS builder
+FROM python:3.15-slim AS builder
 
 WORKDIR /app
 
@@ -30,7 +30,7 @@ RUN uv pip install --system --prefix=/install -r requirements.txt \
     python-multipart \
     websockets
 
-FROM python:3.12-slim AS runner
+FROM python:3.15-slim AS runner
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
